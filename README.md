@@ -150,7 +150,7 @@ py -3.14 -m unittest discover -s tests -p test_wikidata.py -v
 py -3.14 -m pytest -q
 ```
 
-- GitHub's workflow also executes the notebook. Browser checks and balance commands: [VALIDATION.md](docs/VALIDATION.md). Rebuilding data: [DATA.md](docs/DATA.md).
+- `python gate.py` runs the checks, including the notebook. Browser checks and balance commands: [VALIDATION.md](docs/VALIDATION.md). Rebuilding data: [DATA.md](docs/DATA.md).
 - The [v1 tag](https://github.com/symonyeal/Ball-Knowledge/tree/v1) preserves the earlier Python game, notebook, career, rooms, mini-games and reports. Its saves and competitive profiles have a different format with no automatic migration, and its test commands apply to that version.
 
 ## Results
